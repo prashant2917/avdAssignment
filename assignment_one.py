@@ -1,9 +1,3 @@
-import assignment_one
-
-if __name__ == '__main__':
-    assignment_one.km_to_meters()
-
-
 def print_full_name():
      first_name = "AVD"
      last_name = "Group"
@@ -152,3 +146,6 @@ def km_to_meters():
     kilometers = int(input("enter kilometers"))
     meters =  kilometers * 1000
     print(f"meters is {meters}")
+
+if __name__ == '__main__':
+    km_to_meters()
