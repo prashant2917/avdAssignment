@@ -7,9 +7,13 @@
     <option name="selectedModelId" value="auto" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fba1aa04-95eb-4300-8880-519970c99fc6" name="Changes" comment="completed assignment two">
-      <change afterPath="$PROJECT_DIR$/assignment_three.py" afterDir="false" />
+    <list default="true" id="fba1aa04-95eb-4300-8880-519970c99fc6" name="Changes" comment="added .gitignore">
+      <change afterPath="$PROJECT_DIR$/assignment_five.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assignment_four.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assignment_one.py" beforeDir="false" afterPath="$PROJECT_DIR$/assignment_one.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assignment_three.py" beforeDir="false" afterPath="$PROJECT_DIR$/assignment_three.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assignment_two.py" beforeDir="false" afterPath="$PROJECT_DIR$/assignment_two.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,6 +73,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.assignment_five.executor": "Run",
+    "Python.assignment_four.executor": "Run",
     "Python.assignment_one.executor": "Run",
     "Python.assignment_three.executor": "Run",
     "Python.assignment_two.executor": "Run",
@@ -89,7 +95,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.assignment_three">
+  <component name="RunManager">
     <configuration name="assignment_one" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="avdAssignment" />
       <option name="ENV_FILES" value="" />
@@ -181,8 +187,8 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python.assignment_three" />
-        <item itemvalue="Python.assignment_two" />
         <item itemvalue="Python.assignment_one" />
+        <item itemvalue="Python.assignment_two" />
         <item itemvalue="Python.main" />
       </list>
     </recent_temporary>
@@ -218,12 +224,30 @@
       <option name="project" value="LOCAL" />
       <updated>1798297911990</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="completed assignment three">
+      <option name="closed" value="true" />
+      <created>1798303245549</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798303245549</updated>
+    </task>
+    <task id="LOCAL-00004" summary="added .gitignore">
+      <option name="closed" value="true" />
+      <created>1798303275783</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1798303275783</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="completed assignment one" />
     <MESSAGE value="completed assignment two" />
-    <option name="LAST_COMMIT_MESSAGE" value="completed assignment two" />
+    <MESSAGE value="completed assignment three" />
+    <MESSAGE value="added .gitignore" />
+    <option name="LAST_COMMIT_MESSAGE" value="added .gitignore" />
   </component>
 </project>

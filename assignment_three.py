@@ -13,7 +13,7 @@ def atm_pin_withdraw():
             print("Invalid amount or insufficient balance.")
     else:
         print("Incorrect PIN number.")
-
+atm_pin_withdraw()
 def find_biggest_of_three():
     num1 = int(input("Enter first number: "))
     num2 = int(input("Enter second number: "))
@@ -25,7 +25,7 @@ def find_biggest_of_three():
         print("Biggest number is:", num2)
     else:
         print("Biggest number is:", num3)
-
+find_biggest_of_three()
 def check_electricity_category():
     units = int(input("Enter electricity units consumed: "))
 
@@ -41,7 +41,7 @@ def check_electricity_category():
         print("Excessive Consumption")
     else:
         print("Invalid units entered.")
-
+check_electricity_category()
 def traffic_signal():
     color = input("Enter traffic signal color: ").strip().lower()
 
@@ -53,7 +53,7 @@ def traffic_signal():
         print("Go")
     else:
         print("Invalid Signal")
-
+traffic_signal()
 def calculate_employee_bonus():
     basic_salary = float(input("Enter employee basic salary: "))
     attendance = float(input("Enter attendance percentage: "))
@@ -79,7 +79,7 @@ def calculate_employee_bonus():
     print("Experience Bonus:", experience_bonus)
     print("Total Bonus:", total_bonus)
     print("Final Salary:", final_salary)
-
+calculate_employee_bonus()
 def calculate_movie_ticket_bill():
     num_tickets = int(input("Enter number of tickets: "))
     ticket_price = float(input("Enter ticket price: "))
@@ -101,7 +101,7 @@ def calculate_movie_ticket_bill():
 
     final_amount = base_amount - discount + weekend_charge
     print("Final Ticket Amount:", final_amount)
-
+calculate_movie_ticket_bill()
 def check_job_recruitment():
     age = int(input("Enter candidate age: "))
 
@@ -117,11 +117,12 @@ def check_job_recruitment():
             print("Not Eligible for Job")
     else:
         print("Not Eligible for Job")
+check_job_recruitment()
 
-if __name__ == '__main__':
-    #find_biggest_of_three()
-    #check_electricity_category()
-    #traffic_signal()
-    #calculate_employee_bonus()
-    #calculate_movie_ticket_bill()
-    check_job_recruitment()
+
+
+
+
+
+
+

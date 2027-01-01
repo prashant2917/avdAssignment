@@ -7,7 +7,7 @@ def find_biggest_number():
         print("Biggest number is:", num2)
     else:
         print("Both numbers are equal")
-
+find_biggest_number()
 def validate_user():
     username = input("Enter username: ")
     password = input("Enter password: ")
@@ -16,7 +16,7 @@ def validate_user():
         print("Valid user")
     else:
         print("Invalid user")
-
+validate_user()
 
 def withdraw_from_account():
     balance = 10000
@@ -27,7 +27,7 @@ def withdraw_from_account():
         print("Balance updated successfully. Remaining balance:", balance)
     else:
         print("Sorry…! You have low Funds")
-
+withdraw_from_account()
 def check_temperature():
     temp = float(input("Enter temperature in degrees: "))
 
@@ -35,7 +35,7 @@ def check_temperature():
         print("Hot day")
     else:
         print("Normal day")
-
+check_temperature()
 def check_divisible_by_3_and_5():
     num = int(input("Enter a number: "))
 
@@ -43,7 +43,7 @@ def check_divisible_by_3_and_5():
         print(num, "is divisible by both 3 and 5")
     else:
         print(num, "is not divisible by both 3 and 5")
-
+check_divisible_by_3_and_5()
 def calculate_travel_cost():
     kms = float(input("Enter distance in kms: "))
 
@@ -53,13 +53,13 @@ def calculate_travel_cost():
         bill = kms * 8
 
     print("Travel Bill Amount: Rs", bill)
-
+calculate_travel_cost()
 def check_subject_marks():
     marks = float(input("Enter subject marks: "))
 
     if marks < 0 or marks > 100:
         print("Invalid Marks")
-
+check_subject_marks()
 def calculate_pizza_bill():
     pizza_cost = float(input("Enter pizza cost: "))
     qty = int(input("Enter quantity: "))
@@ -73,7 +73,7 @@ def calculate_pizza_bill():
         print("Final Bill Amount:", final_bill)
     else:
         print("Final Bill Amount:", bill_amount)
-
+calculate_pizza_bill()
 def calculate_employee_salary():
     annual_salary = float(input("Enter employee annual salary: "))
     monthly_salary = annual_salary / 12
@@ -86,7 +86,7 @@ def calculate_employee_salary():
     else:
         print("No tax applied.")
         print("Monthly Salary:", monthly_salary)
-
+calculate_employee_salary()
 def calculate_redbus_bill():
     ticket_cost = float(input("Enter ticket cost: "))
     num_tickets = int(input("Enter number of tickets: "))
@@ -101,7 +101,7 @@ def calculate_redbus_bill():
     else:
         print("No discount applied.")
         print("Final Bill Amount:", bill_amount)
-
+calculate_redbus_bill()
 def check_job_eligibility():
     age = int(input("Enter your age: "))
 
@@ -109,7 +109,7 @@ def check_job_eligibility():
         print("You are eligible to apply this job offer")
     else:
         print("Sorry..! Low age to apply this Job")
-
+check_job_eligibility()
 def check_scholarship_eligibility():
     name = input("Enter Student Name: ")
     percentage = float(input("Enter Percentage: "))
@@ -120,7 +120,7 @@ def check_scholarship_eligibility():
         print(name, "Eligible for Scholarship")
     else:
         print(name, "Not Eligible")
-
+check_scholarship_eligibility()
 def atm_withdrawal_system():
     balance = float(input("Enter account balance: "))
     withdraw_amount = float(input("Enter withdrawal amount: "))
@@ -131,5 +131,4 @@ def atm_withdrawal_system():
         balance = balance - withdraw_amount
         print("Withdrawal successful. Balance amount after withdraw:", balance)
 
-if __name__ == '__main__':
-   atm_withdrawal_system()
+atm_withdrawal_system()
