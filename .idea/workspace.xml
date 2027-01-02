@@ -7,7 +7,8 @@
     <option name="selectedModelId" value="auto" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fba1aa04-95eb-4300-8880-519970c99fc6" name="Changes" comment="assignment four,five,six">
+    <list default="true" id="fba1aa04-95eb-4300-8880-519970c99fc6" name="Changes" comment="added workspace.xml in .gitignore">
+      <change afterPath="$PROJECT_DIR$/assignment_seven.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -65,24 +66,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.assignment_five.executor&quot;: &quot;Run&quot;,
-    &quot;Python.assignment_four.executor&quot;: &quot;Run&quot;,
-    &quot;Python.assignment_one.executor&quot;: &quot;Run&quot;,
-    &quot;Python.assignment_six.executor&quot;: &quot;Run&quot;,
-    &quot;Python.assignment_three.executor&quot;: &quot;Run&quot;,
-    &quot;Python.assignment_two.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/prashant/data and analytics/python/avdAssignment&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.assignment_five.executor": "Run",
+    "Python.assignment_four.executor": "Run",
+    "Python.assignment_one.executor": "Run",
+    "Python.assignment_seven.executor": "Run",
+    "Python.assignment_six.executor": "Run",
+    "Python.assignment_three.executor": "Run",
+    "Python.assignment_two.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/prashant/data and analytics/python/avdAssignment",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -91,7 +93,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.assignment_one">
+  <component name="RunManager">
     <configuration name="assignment_one" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="avdAssignment" />
       <option name="ENV_FILES" value="" />
@@ -244,7 +246,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798815628944</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="added workspace.xml in .gitignore">
+      <option name="closed" value="true" />
+      <created>1798888310882</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1798888310882</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -253,6 +263,7 @@
     <MESSAGE value="completed assignment three" />
     <MESSAGE value="added .gitignore" />
     <MESSAGE value="assignment four,five,six" />
-    <option name="LAST_COMMIT_MESSAGE" value="assignment four,five,six" />
+    <MESSAGE value="added workspace.xml in .gitignore" />
+    <option name="LAST_COMMIT_MESSAGE" value="added workspace.xml in .gitignore" />
   </component>
 </project>
