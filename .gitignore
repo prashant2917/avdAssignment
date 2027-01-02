@@ -42,3 +42,5 @@ htmlcov/
 
 # macOS
 .DS_Store
+
+.idea/workspace.xml
